@@ -1,0 +1,17 @@
+streamlit
+python-dotenv
+openai
+langchain
+langchain-openai
+langchain-community
+langchain-core
+langchain-text-splitters
+pinecone-client
+pinecone
+tiktoken
+faster-whisper
+yt-dlp
+sentence-transformers
+numpy
+pydantic
+requests

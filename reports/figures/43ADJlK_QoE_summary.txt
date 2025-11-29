@@ -1,0 +1,3 @@
+Transcript length: 16,938 characters
+Number of chunks: 21
+Average chunk length: 980.0 characters

@@ -1,0 +1,31 @@
+project:
+  name: "medibot_youtube_qa"
+  seed: 42
+
+models:
+  llm: "gpt-4o"
+  embeddings: "text-embedding-3-small"
+  whisper: "base"
+
+vector_store:
+  provider: "pinecone"         
+  index_name: "medibot-youtube"
+  namespace: "all-videos"
+
+paths:
+  raw: "data/raw"
+  processed: "data/processed"
+  reports: "reports"
+  figures: "reports/figures"
+
+retrieval:
+  chunk_size: 1000
+  chunk_overlap: 200
+  top_k: 5
+
+agent:
+  type: "zero-shot-react-description"
+  tools: ["retriever", "summarizer"]
+
+evaluation:
+  metrics: ["BLEU", "ROUGE", "SemanticSimilarity"]

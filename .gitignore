@@ -1,0 +1,73 @@
+# SECRETS & ENV VARIABLES
+.env
+*.env
+
+# USER DATA (SHOULD NEVER BE PUBLIC)
+
+data/user_history/
+data/raw/
+data/processed/
+data/results/
+data/evaluation/video_index.json
+data/evaluation/qa_eval.json
+
+# AUDIO / WHISPER CACHE
+
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.webm
+*.tmp
+*.temp
+*.cache/
+
+# MODEL / VECTOR UPLOADS
+
+vector_store/
+pinecone/
+*.pkl
+*.pickle
+
+# PYTHON CACHE
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# NOTEBOOK CACHE
+
+.ipynb_checkpoints/
+
+# LOGS
+
+*.log
+logs/
+log.txt
+
+# OS / IDE CLUTTER
+
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# STREAMLIT CACHE
+
+.streamlit/
+
+# ENVIRONMENTS (pip/conda)
+
+venv/
+env/
+venv*/
+.env/
+.conda/
+.pyenv/
+
+# TEST FILES
+
+tests/
